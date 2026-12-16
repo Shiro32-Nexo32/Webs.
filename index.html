@@ -3,42 +3,146 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#1c1008" />
-    <meta name="description" content="La carta digital de La Taberna de RuMaku." />
-    <title>La Taberna de RuMaku | Carta</title>
+    <title>Shiro — Software y Proyectos</title>
+    <meta
+      name="description"
+      content="Portafolio interactivo de aplicaciones de escritorio y Android desarrolladas por Shiro32-Nexo32."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="site-shell">
-      <section class="cover" id="inicio" aria-labelledby="cover-title">
-        <img class="cover-image" src="assets/carta/carta-1.webp" alt="Portada de La Taberna de RuMaku" />
-        <div class="cover-shade"></div>
-        <div class="cover-action">
-          <p class="eyebrow">Carta digital</p>
-          <h1 id="cover-title">La Taberna de <span>RuMaku</span></h1>
-          <p>Come, bebe y que la suerte te acompañe.</p>
-          <button class="open-menu" type="button" data-open-menu>🍺 Abrir carta</button>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Shiro<span class="brand-sub">.dev</span></span>
+        </a>
+        <nav class="topbar-nav" aria-label="Navegación principal">
+          <a href="#proyectos">Proyectos</a>
+          <a href="#apoyo">Apoyar</a>
+          <a id="github-profile-link" href="https://github.com/Shiro32-Nexo32" target="_blank" rel="noopener">
+            GitHub
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- DIAL GIRATORIO DE PROYECTOS -->
+      <section class="dial-section" id="proyectos" aria-label="Selector giratorio de proyectos">
+        <div class="container dial-layout">
+          <div class="dial-intro">
+            <p class="mono-kicker">INDICE INTERACTIVO · <span id="dial-counter">01 / 02</span></p>
+            <h1>Software hecho para usarse cada dia.</h1>
+            <p class="lead">
+              Herramientas de escritorio y Android construidas sin intermediarios ni suscripciones.
+              Gira el selector o usa las flechas para explorar cada proyecto y descargar su ejecutable.
+            </p>
+            <div class="dial-controls">
+              <button class="dial-step" id="prev-project" type="button" aria-label="Proyecto anterior">
+                ← Anterior
+              </button>
+              <button class="dial-step" id="next-project" type="button" aria-label="Siguiente proyecto">
+                Siguiente →
+              </button>
+            </div>
+          </div>
+
+          <div class="dial-stage" id="dial-stage" title="Gira con la rueda del ratón o haz clic en un proyecto">
+            <div class="dial-housing">
+              <div class="dial-pointer" aria-hidden="true"></div>
+              <div class="dial-wheel" id="dial-wheel">
+                <div class="dial-ticks" aria-hidden="true"></div>
+              </div>
+              <div class="dial-hub">
+                <span class="hub-index mono" id="hub-index">01</span>
+                <span class="hub-label" id="hub-label">Kirby Island</span>
+                <span class="hub-platform mono" id="hub-platform">Windows 10 / 11</span>
+              </div>
+            </div>
+            <div class="dial-pills" id="dial-pills" role="tablist" aria-label="Lista de proyectos"></div>
+          </div>
         </div>
       </section>
 
-      <section class="menu" id="carta" aria-label="Carta de La Taberna de RuMaku" hidden>
-        <header class="topbar">
-          <button class="home-link" type="button" data-home aria-label="Volver a la portada">⌂ <span>Inicio</span></button>
-          <p class="brand">La Taberna de <strong>RuMaku</strong></p>
-          <span class="topbar-spacer" aria-hidden="true"></span>
-        </header>
+      <!-- ESCAPARATE DEL PROYECTO ACTIVO -->
+      <section class="showcase-section" aria-live="polite">
+        <div class="container">
+          <article class="showcase-card" id="showcase-card">
+            <div class="showcase-copy">
+              <div class="meta-row">
+                <span class="tag-version mono" id="proj-version">v2.0.0</span>
+                <span class="tag-platform mono" id="proj-platform">Windows 10 / 11</span>
+                <span class="tag-category" id="proj-category">Escritorio interactivo</span>
+              </div>
 
-        <div class="menu-stage" id="menu-stage">
-          <img id="menu-page" class="menu-page" src="assets/carta/carta-1.webp" alt="Página 1 de la carta: portada" />
+              <h2 id="proj-title">Kirby Island</h2>
+              <p class="proj-tagline" id="proj-tagline"></p>
+              <p class="proj-pitch" id="proj-pitch"></p>
+
+              <ul class="proj-highlights" id="proj-highlights"></ul>
+
+              <div class="stack-row" id="proj-stack"></div>
+
+              <div class="action-row">
+                <a class="btn-download" id="proj-download" href="#" target="_blank" rel="noopener">
+                  Descargar
+                </a>
+                <a class="btn-repo" id="proj-repo" href="#" target="_blank" rel="noopener">
+                  Repositorio GitHub
+                </a>
+                <a class="btn-live" id="proj-live" href="#" target="_blank" rel="noopener" hidden>
+                  Ver web
+                </a>
+              </div>
+              <p class="download-meta mono" id="proj-download-meta"></p>
+            </div>
+
+            <div class="showcase-visual" id="proj-visual"></div>
+          </article>
         </div>
+      </section>
 
-        <nav class="page-controls" aria-label="Navegación de páginas">
-          <button id="previous-page" type="button">← <span>Anterior</span></button>
-          <output id="page-count" aria-live="polite">Página 1 / 6</output>
-          <button id="next-page" type="button"><span>Siguiente</span> →</button>
-        </nav>
+      <!-- APOYO / KO-FI -->
+      <section class="support-section" id="apoyo">
+        <div class="container support-box">
+          <div class="support-copy">
+            <p class="mono-kicker">DESARROLLO INDEPENDIENTE · 0 €</p>
+            <h2>Todo el software aqui es gratuito y abierto.</h2>
+            <p>
+              Si alguna aplicacion te ahorra tiempo o te resulta util en el dia a dia, puedes
+              invitarme a un cafe desde Ko-fi (acepta tarjeta Visa/Mastercard y PayPal, sin registros obligatorios).
+            </p>
+          </div>
+          <div class="support-actions">
+            <a class="btn-kofi" id="kofi-link" href="https://ko-fi.com/" target="_blank" rel="noopener">
+              Invitame a un cafe en Ko-fi
+            </a>
+            <p class="support-note mono" id="kofi-note" hidden>
+              Pendiente de enlazar usuario en projects.js
+            </p>
+          </div>
+        </div>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Shiro32-Nexo32 · Código abierto bajo licencias libres en GitHub</p>
+        <div class="footer-links">
+          <a id="footer-github" href="https://github.com/Shiro32-Nexo32" target="_blank" rel="noopener">GitHub</a>
+          <a id="footer-taberna" href="./taberna/">La Taberna de RuMaku</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="projects.js"></script>
     <script src="app.js"></script>
   </body>
 </html>
