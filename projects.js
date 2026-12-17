@@ -75,6 +75,36 @@ window.PROJECTS = [
     },
   },
   {
+    id: "illojuan-alert",
+    shortName: "IlloJuan Alert",
+    version: "v2.0",
+    platform: "Android 7+ & Windows",
+    category: "Alarma 24/7 Twitch",
+    accent: "#9146FF",
+    accentSoft: "#EFEAFE",
+    tagline: "La alarma nuclear que si te despierta cuando abre directo.",
+    pitch:
+      "Detector de directos en tiempo real mediante Twitch API + Cloudflare Workers + Firebase FCM con Ruleta de Memes animada, vibracion de alarma, flash estroboscopico, aviso en smartwatch y app de escritorio para Windows.",
+    highlights: [
+      "Vigilante 24/7 en la nube que despierta el movil aunque este cerrado o bloqueado.",
+      "Ruleta de Memes personalizable con tu propio MP3, videos MP4 y enlace de Twitch.",
+      "Notificacion paralela para smartwatch y version Electron en bandeja para Windows.",
+    ],
+    stack: ["Kotlin", "Firebase FCM", "Cloudflare Workers", "Electron"],
+    repoUrl: "https://github.com/Shiro32-Nexo32/IlloJuanAlert",
+    liveUrl: "https://shiro32-nexo32.github.io/IlloJuanAlert/",
+    download: {
+      label: "Ver web y descarga",
+      url: "https://shiro32-nexo32.github.io/IlloJuanAlert/",
+      meta: "Android + Windows · Cloud 24/7",
+    },
+    media: {
+      type: "image",
+      src: "assets/projects/illojuan-alert.jpg",
+      alt: "Captura real de IlloJuan Alert mostrando la Ruleta de Memes en directo",
+    },
+  },
+  {
     id: "koi-tracker",
     shortName: "KOI Tracker",
     version: "Web · Archivo",
