@@ -20,21 +20,21 @@
 }
 
 :root[data-theme="dark"] {
-  --bg: #0b0f17;
-  --surface: #121826;
-  --surface-alt: #1a2335;
-  --text: #f1f5f9;
-  --text-muted: #94a3b8;
-  --border: #243047;
+  --bg: #0b0e1d;
+  --surface: #131830;
+  --surface-alt: #1b2242;
+  --text: #f8fafc;
+  --text-muted: #b4c2de;
+  --border: #2a355c;
   --blue: #3b82f6;
-  --blue-soft: rgba(59, 130, 246, 0.16);
-  --red: #ef4444;
-  --red-soft: rgba(239, 68, 68, 0.16);
-  --accent: #3b82f6;
-  --accent-soft: rgba(59, 130, 246, 0.16);
-  --topbar-bg: rgba(11, 15, 23, 0.9);
-  --dot-color: rgba(148, 163, 184, 0.08);
-  --shadow-card: 0 16px 40px rgba(0, 0, 0, 0.45);
+  --blue-soft: rgba(59, 130, 246, 0.22);
+  --red: #f43f5e;
+  --red-soft: rgba(244, 63, 94, 0.2);
+  --accent: #60a5fa;
+  --accent-soft: rgba(59, 130, 246, 0.22);
+  --topbar-bg: rgba(11, 14, 29, 0.88);
+  --dot-color: rgba(148, 163, 220, 0.1);
+  --shadow-card: 0 18px 46px rgba(3, 6, 18, 0.6), 0 0 0 1px rgba(96, 165, 250, 0.08);
 }
 
 * {
@@ -180,6 +180,34 @@ h1, h2, h3 {
   opacity: 0.9;
 }
 
+:root[data-theme="dark"] .about-card {
+  background: linear-gradient(160deg, #171e3b 0%, #12172c 100%);
+  border-color: #313e6b;
+}
+
+:root[data-theme="dark"] .showcase-card {
+  background: linear-gradient(155deg, #151c36 0%, #11162a 100%);
+  border-color: #2e3b66;
+}
+
+:root[data-theme="dark"] .support-box {
+  background:
+    radial-gradient(circle at 90% 20%, var(--red-soft) 0%, transparent 50%),
+    radial-gradient(circle at 10% 80%, var(--blue-soft) 0%, transparent 50%),
+    #131830;
+  border-color: #313e6b;
+}
+
+:root[data-theme="dark"] .dial-wheel {
+  background: radial-gradient(circle at 50% 35%, #1c2447 0%, #12172c 75%);
+  border-color: #334170;
+}
+
+:root[data-theme="dark"] .dial-hub {
+  background: #0d1122;
+  border-color: #334170;
+}
+
 /* ABOUT HERO */
 .about-section {
   position: relative;
@@ -187,8 +215,8 @@ h1, h2, h3 {
   border-bottom: 1px solid var(--border);
   overflow: hidden;
   background:
-    radial-gradient(circle at 12% 18%, rgba(29, 78, 216, 0.08) 0%, transparent 45%),
-    radial-gradient(circle at 88% 80%, rgba(220, 38, 38, 0.07) 0%, transparent 42%);
+    radial-gradient(ellipse 65% 60% at 14% 18%, var(--blue-soft) 0%, transparent 60%),
+    radial-gradient(ellipse 55% 55% at 88% 78%, var(--red-soft) 0%, transparent 58%);
 }
 
 .about-layout {

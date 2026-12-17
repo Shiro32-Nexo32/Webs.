@@ -9,7 +9,7 @@
     }
   }
 
-  const savedTheme = localStorage.getItem(THEME_KEY) || "light";
+  const savedTheme = localStorage.getItem(THEME_KEY) || "dark";
   applyTheme(savedTheme);
 
   if (themeToggle) {
