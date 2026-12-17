@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shiro — Software, Android y Videojuegos Indies</title>
-    <link rel="icon" type="image/svg+xml" href="assets/shiro-logo.svg?v=7" />
+    <link rel="icon" type="image/svg+xml" href="assets/shiro-logo.svg?v=8" />
     <meta
       name="description"
       content="Portafolio de Shiro32-Nexo32: estudiante de Ingenieria Informatica creando software de escritorio, apps Android y videojuegos indies."
@@ -15,13 +15,13 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=7" />
+    <link rel="stylesheet" href="styles.css?v=8" />
   </head>
   <body>
     <header class="topbar">
       <div class="container topbar-inner">
         <a class="brand" href="#top">
-          <img class="brand-logo" src="assets/shiro-logo.svg?v=7" alt="" width="28" height="28" />
+          <img class="brand-logo" src="assets/shiro-logo.svg?v=8" alt="" width="28" height="28" />
           <span>Shiro<span class="brand-sub">.dev</span></span>
         </a>
         <nav class="topbar-nav" aria-label="Navegación principal">
@@ -48,7 +48,7 @@
       <!-- PRIMERA CARA: SOBRE MI -->
       <section class="about-section" id="sobre-mi" aria-label="Presentación personal">
         <div class="container about-layout">
-          <div class="about-copy" data-reveal>
+          <div class="about-copy" data-reveal="left">
             <p class="mono-kicker">INGENIERIA INFORMATICA · SOFTWARE &amp; INDIE DEV</p>
             <h1>Hola, soy Shiro. Construyo software por gusto propio.</h1>
             <p class="about-text">
@@ -76,11 +76,20 @@
               >
                 Hacer encargo
               </a>
+              <a
+                class="btn-blue"
+                id="about-kofi-btn"
+                href="https://ko-fi.com/"
+                target="_blank"
+                rel="noopener"
+              >
+                Apoyar en Ko-fi
+              </a>
               <a class="btn-outline" href="#proyectos">Ver proyectos</a>
             </div>
           </div>
 
-          <aside class="about-card" data-reveal data-reveal-delay="120" aria-label="Ficha de desarrollador">
+          <aside class="about-card" data-reveal="right" data-reveal-delay="120" aria-label="Ficha de desarrollador">
             <div class="about-card-head">
               <img
                 id="about-avatar"
@@ -122,7 +131,7 @@
       <!-- DIAL GIRATORIO DE PROYECTOS -->
       <section class="dial-section" id="proyectos" aria-label="Selector giratorio de proyectos">
         <div class="container dial-layout">
-          <div class="dial-intro" data-reveal>
+          <div class="dial-intro" data-reveal="left">
             <p class="mono-kicker">INDICE INTERACTIVO · <span id="dial-counter">01 / 04</span></p>
             <h2>Explora cada proyecto.</h2>
             <p class="lead">
@@ -142,7 +151,7 @@
           <div
             class="dial-stage"
             id="dial-stage"
-            data-reveal
+            data-reveal="right"
             data-reveal-delay="120"
             title="Gira con la rueda del raton o haz clic en un proyecto"
           >
@@ -165,7 +174,7 @@
       <!-- ESCAPARATE DEL PROYECTO ACTIVO -->
       <section class="showcase-section" aria-live="polite">
         <div class="container">
-          <article class="showcase-card" id="showcase-card" data-reveal>
+          <article class="showcase-card" id="showcase-card" data-reveal="up">
             <div class="showcase-copy">
               <div class="meta-row">
                 <span class="tag-version mono" id="proj-version">v2.0.0</span>
@@ -202,7 +211,7 @@
 
       <!-- ENCARGOS Y APOYO / KO-FI -->
       <section class="support-section" id="encargos">
-        <div class="container support-box" data-reveal>
+        <div class="container support-box" data-reveal="up">
           <div class="support-copy">
             <p class="mono-kicker">ENCARGOS A MEDIDA &amp; APOYO</p>
             <h2>Software gratuito, o encargos a medida por Ko-fi.</h2>
@@ -243,7 +252,7 @@
       </div>
     </footer>
 
-    <script src="projects.js?v=7"></script>
-    <script src="app.js?v=7"></script>
+    <script src="projects.js?v=8"></script>
+    <script src="app.js?v=8"></script>
   </body>
 </html>

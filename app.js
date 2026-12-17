@@ -33,6 +33,7 @@
 
   const kofiLink = document.getElementById("kofi-link");
   const kofiTopLink = document.getElementById("kofi-top-link");
+  const aboutKofiBtn = document.getElementById("about-kofi-btn");
   const kofiNote = document.getElementById("kofi-note");
   const githubProfileLink = document.getElementById("github-profile-link");
   const aboutGithubBtn = document.getElementById("about-github-btn");
@@ -54,6 +55,7 @@
   if (config.kofiUrl) {
     if (kofiLink) kofiLink.href = config.kofiUrl;
     if (kofiTopLink) kofiTopLink.href = config.kofiUrl;
+    if (aboutKofiBtn) aboutKofiBtn.href = config.kofiUrl;
   }
   if (config.kofiConfigured === false && kofiNote) {
     kofiNote.hidden = false;
