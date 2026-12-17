@@ -33,7 +33,6 @@
 
   const kofiLink = document.getElementById("kofi-link");
   const kofiTopLink = document.getElementById("kofi-top-link");
-  const aboutKofiBtn = document.getElementById("about-kofi-btn");
   const kofiNote = document.getElementById("kofi-note");
   const githubProfileLink = document.getElementById("github-profile-link");
   const aboutGithubBtn = document.getElementById("about-github-btn");
@@ -42,22 +41,21 @@
   const footerTaberna = document.getElementById("footer-taberna");
 
   if (config.githubProfile) {
-    githubProfileLink.href = config.githubProfile;
-    aboutGithubBtn.href = config.githubProfile;
-    footerGithub.href = config.githubProfile;
+    if (githubProfileLink) githubProfileLink.href = config.githubProfile;
+    if (aboutGithubBtn) aboutGithubBtn.href = config.githubProfile;
+    if (footerGithub) footerGithub.href = config.githubProfile;
   }
-  if (config.avatarUrl) {
+  if (config.avatarUrl && aboutAvatar) {
     aboutAvatar.src = config.avatarUrl;
   }
-  if (config.tabernaUrl) {
+  if (config.tabernaUrl && footerTaberna) {
     footerTaberna.href = config.tabernaUrl;
   }
   if (config.kofiUrl) {
-    kofiLink.href = config.kofiUrl;
-    kofiTopLink.href = config.kofiUrl;
-    aboutKofiBtn.href = config.kofiUrl;
+    if (kofiLink) kofiLink.href = config.kofiUrl;
+    if (kofiTopLink) kofiTopLink.href = config.kofiUrl;
   }
-  if (config.kofiConfigured === false) {
+  if (config.kofiConfigured === false && kofiNote) {
     kofiNote.hidden = false;
   }
 
