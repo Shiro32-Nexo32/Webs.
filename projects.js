@@ -64,9 +64,9 @@ window.PROJECTS = [
     repoUrl: "https://github.com/Shiro32-Nexo32/SmartDrive",
     liveUrl: "https://shiro32-nexo32.github.io/SmartDrive/",
     download: {
-      label: "Ver APK y lanzamientos",
-      url: "https://github.com/Shiro32-Nexo32/SmartDrive/releases",
-      meta: "Android APK · Proximamente en Releases",
+      label: "Descargar APK (.apk)",
+      url: "https://github.com/Shiro32-Nexo32/SmartDrive/releases/latest/download/SmartDrive.apk",
+      meta: "Android 8+ · Release v0.22.3",
     },
     media: {
       type: "image",
