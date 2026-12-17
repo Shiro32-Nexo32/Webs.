@@ -144,20 +144,6 @@ h1, h2, h3 {
   background: radial-gradient(circle at 18% 20%, rgba(194, 24, 103, 0.06) 0%, transparent 48%);
 }
 
-.hero-backdrop-word {
-  position: absolute;
-  top: 22px;
-  right: -40px;
-  font-size: clamp(44px, 7vw, 108px);
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  color: rgba(22, 19, 22, 0.035);
-  white-space: nowrap;
-  pointer-events: none;
-  user-select: none;
-  will-change: transform;
-}
-
 .about-layout {
   position: relative;
   z-index: 1;

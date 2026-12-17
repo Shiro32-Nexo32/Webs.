@@ -296,23 +296,4 @@
   } else {
     revealEls.forEach((el) => el.classList.add("is-visible"));
   }
-
-  // Subtle scroll-linked parallax on the hero backdrop word
-  const parallaxWord = document.getElementById("hero-parallax-word");
-  if (parallaxWord) {
-    let ticking = false;
-    window.addEventListener(
-      "scroll",
-      () => {
-        if (ticking) return;
-        ticking = true;
-        window.requestAnimationFrame(() => {
-          const y = window.scrollY || 0;
-          parallaxWord.style.transform = `translate3d(${(-y * 0.14).toFixed(1)}px, ${(y * 0.08).toFixed(1)}px, 0)`;
-          ticking = false;
-        });
-      },
-      { passive: true }
-    );
-  }
 })();
