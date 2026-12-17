@@ -275,4 +275,44 @@
   });
 
   selectProject(0, false);
+
+  // Scroll reveal for sections and cards
+  const revealEls = document.querySelectorAll("[data-reveal]");
+  if ("IntersectionObserver" in window && revealEls.length > 0) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const delay = Number(entry.target.getAttribute("data-reveal-delay") || 0);
+          window.setTimeout(() => {
+            entry.target.classList.add("is-visible");
+          }, delay);
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.14 }
+    );
+    revealEls.forEach((el) => observer.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+  }
+
+  // Subtle scroll-linked parallax on the hero backdrop word
+  const parallaxWord = document.getElementById("hero-parallax-word");
+  if (parallaxWord) {
+    let ticking = false;
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(() => {
+          const y = window.scrollY || 0;
+          parallaxWord.style.transform = `translate3d(${(-y * 0.14).toFixed(1)}px, ${(y * 0.08).toFixed(1)}px, 0)`;
+          ticking = false;
+        });
+      },
+      { passive: true }
+    );
+  }
 })();

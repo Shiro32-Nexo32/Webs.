@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shiro — Software, Android y Videojuegos Indies</title>
-    <link rel="icon" type="image/svg+xml" href="assets/shiro-logo.svg" />
+    <link rel="icon" type="image/svg+xml" href="assets/shiro-logo.svg?v=5" />
     <meta
       name="description"
       content="Portafolio de Shiro32-Nexo32: estudiante de Ingenieria Informatica creando software de escritorio, apps Android y videojuegos indies."
@@ -15,18 +15,19 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=5" />
   </head>
   <body>
     <header class="topbar">
       <div class="container topbar-inner">
         <a class="brand" href="#top">
-          <img class="brand-logo" src="assets/shiro-logo.svg" alt="" width="26" height="26" />
+          <img class="brand-logo" src="assets/shiro-logo.svg?v=5" alt="" width="28" height="28" />
           <span>Shiro<span class="brand-sub">.dev</span></span>
         </a>
         <nav class="topbar-nav" aria-label="Navegación principal">
           <a href="#sobre-mi">Sobre mi</a>
           <a href="#proyectos">Proyectos</a>
+          <a href="#encargos">Encargos</a>
           <a class="nav-kofi" id="kofi-top-link" href="https://ko-fi.com/" target="_blank" rel="noopener">
             Ko-fi
           </a>
@@ -46,8 +47,11 @@
     <main id="top">
       <!-- PRIMERA CARA: SOBRE MI -->
       <section class="about-section" id="sobre-mi" aria-label="Presentación personal">
+        <div class="hero-backdrop-word mono" id="hero-parallax-word" aria-hidden="true">
+          SHIRO · SOFTWARE · INDIE
+        </div>
         <div class="container about-layout">
-          <div class="about-copy">
+          <div class="about-copy" data-reveal>
             <p class="mono-kicker">INGENIERIA INFORMATICA · SOFTWARE &amp; INDIE DEV</p>
             <h1>Hola, soy Shiro. Construyo software por gusto propio.</h1>
             <p class="about-text">
@@ -56,9 +60,8 @@
               aplicaciones Android y videojuegos indies de manera autonoma.
             </p>
             <p class="about-text">
-              Me gusta hacer cosas utiles que se sientan rapidas, limpias y sin suscripciones
-              detras. Todo lo que ves aqui abajo nace de probar ideas reales y pulirlas hasta
-              que se pueden usar cada dia.
+              Todo lo que publico aqui es abierto y gratuito. Si necesitas una aplicacion o web
+              hecha a medida, tambien acepto encargos (de pago mediante <strong>Ko-fi</strong>).
             </p>
             <div class="about-actions">
               <a
@@ -70,27 +73,24 @@
               >
                 Ir a mi GitHub
               </a>
-              <a class="btn-outline" href="#proyectos">Ver proyectos</a>
               <a
-                class="btn-outline"
-                id="about-kofi-btn"
-                href="https://ko-fi.com/"
-                target="_blank"
-                rel="noopener"
+                class="btn-accent"
+                href="mailto:raulbermudeztenaz@gmail.com?subject=Hacer%20encargo%20de%20software"
               >
-                Invitar a un cafe
+                Hacer encargo
               </a>
+              <a class="btn-outline" href="#proyectos">Ver proyectos</a>
             </div>
           </div>
 
-          <aside class="about-card" aria-label="Ficha de desarrollador">
+          <aside class="about-card" data-reveal data-reveal-delay="120" aria-label="Ficha de desarrollador">
             <div class="about-card-head">
               <img
                 id="about-avatar"
                 src="https://github.com/Shiro32-Nexo32.png"
                 alt="Avatar de Shiro32-Nexo32 en GitHub"
-                width="72"
-                height="72"
+                width="76"
+                height="76"
               />
               <div>
                 <p class="about-name">Shiro</p>
@@ -107,12 +107,15 @@
                 <dd>Software util, apps Android y videojuegos indies</dd>
               </div>
               <div>
-                <dt class="mono">Filosofia</dt>
-                <dd>Codigo abierto, ejecucion directa y coste 0 €</dd>
-              </div>
-              <div>
-                <dt class="mono">Encargos</dt>
-                <dd><a class="about-mail" href="mailto:raulbermudeztenaz@gmail.com">raulbermudeztenaz@gmail.com</a></dd>
+                <dt class="mono">Encargos a medida</dt>
+                <dd>
+                  <a
+                    class="about-mail"
+                    href="mailto:raulbermudeztenaz@gmail.com?subject=Hacer%20encargo%20de%20software"
+                  >
+                    raulbermudeztenaz@gmail.com
+                  </a>
+                </dd>
               </div>
             </dl>
           </aside>
@@ -122,11 +125,11 @@
       <!-- DIAL GIRATORIO DE PROYECTOS -->
       <section class="dial-section" id="proyectos" aria-label="Selector giratorio de proyectos">
         <div class="container dial-layout">
-          <div class="dial-intro">
+          <div class="dial-intro" data-reveal>
             <p class="mono-kicker">INDICE INTERACTIVO · <span id="dial-counter">01 / 04</span></p>
             <h2>Explora cada proyecto.</h2>
             <p class="lead">
-              Gira el selector o usa las flechas para cambiar entre mis proyectos principales y
+              Gira la rueda, usa las flechas o desliza para recorrer mis proyectos principales y
               webs anteriores, ver como funcionan y descargar sus ejecutables.
             </p>
             <div class="dial-controls">
@@ -139,7 +142,13 @@
             </div>
           </div>
 
-          <div class="dial-stage" id="dial-stage" title="Gira con la rueda del raton o haz clic en un proyecto">
+          <div
+            class="dial-stage"
+            id="dial-stage"
+            data-reveal
+            data-reveal-delay="120"
+            title="Gira con la rueda del raton o haz clic en un proyecto"
+          >
             <div class="dial-housing">
               <div class="dial-pointer" aria-hidden="true"></div>
               <div class="dial-wheel" id="dial-wheel">
@@ -159,7 +168,7 @@
       <!-- ESCAPARATE DEL PROYECTO ACTIVO -->
       <section class="showcase-section" aria-live="polite">
         <div class="container">
-          <article class="showcase-card" id="showcase-card">
+          <article class="showcase-card" id="showcase-card" data-reveal>
             <div class="showcase-copy">
               <div class="meta-row">
                 <span class="tag-version mono" id="proj-version">v2.0.0</span>
@@ -194,26 +203,28 @@
         </div>
       </section>
 
-      <!-- APOYO / KO-FI -->
-      <section class="support-section" id="apoyo">
-        <div class="container support-box">
+      <!-- ENCARGOS Y APOYO / KO-FI -->
+      <section class="support-section" id="encargos">
+        <div class="container support-box" data-reveal>
           <div class="support-copy">
-            <p class="mono-kicker">DESARROLLO INDEPENDIENTE · 0 €</p>
-            <h2>Todo el software aqui es gratuito y abierto.</h2>
+            <p class="mono-kicker">ENCARGOS A MEDIDA &amp; APOYO</p>
+            <h2>Software gratuito, o encargos a medida por Ko-fi.</h2>
             <p>
-              Si alguna aplicacion te ahorra tiempo o te resulta util en el dia a dia, puedes
-              invitarme a un cafe desde Ko-fi (acepta tarjeta Visa/Mastercard y PayPal, sin registros obligatorios).
-              Tambien acepto encargos para desarrollar software a medida escribiendo a
-              <a class="inline-mail" href="mailto:raulbermudeztenaz@gmail.com">raulbermudeztenaz@gmail.com</a>.
+              Todas las apps publicadas aqui son gratuitas y abiertas. Si quieres apoyar mi trabajo
+              puedes invitarme a un cafe, y si necesitas que desarrolle una herramienta o web para ti,
+              los encargos a medida tienen coste y se gestionan de forma segura mediante <strong>Ko-fi</strong>.
             </p>
           </div>
           <div class="support-actions">
             <div class="support-btns">
-              <a class="btn-kofi" id="kofi-link" href="https://ko-fi.com/" target="_blank" rel="noopener">
-                Invitame a un cafe en Ko-fi
+              <a
+                class="btn-accent"
+                href="mailto:raulbermudeztenaz@gmail.com?subject=Hacer%20encargo%20de%20software"
+              >
+                Hacer encargo
               </a>
-              <a class="btn-outline" href="mailto:raulbermudeztenaz@gmail.com?subject=Encargo%20de%20software">
-                Pedir encargo
+              <a class="btn-kofi" id="kofi-link" href="https://ko-fi.com/" target="_blank" rel="noopener">
+                Apoyar / Pagar en Ko-fi
               </a>
             </div>
             <p class="support-note mono" id="kofi-note" hidden>
@@ -228,13 +239,14 @@
       <div class="container footer-inner">
         <p>Shiro32-Nexo32 · Codigo abierto bajo licencias libres en GitHub</p>
         <div class="footer-links">
+          <a href="mailto:raulbermudeztenaz@gmail.com?subject=Hacer%20encargo%20de%20software">Hacer encargo</a>
           <a id="footer-github" href="https://github.com/Shiro32-Nexo32" target="_blank" rel="noopener">GitHub</a>
           <a id="footer-taberna" href="./taberna/">La Taberna de RuMaku</a>
         </div>
       </div>
     </footer>
 
-    <script src="projects.js"></script>
-    <script src="app.js"></script>
+    <script src="projects.js?v=5"></script>
+    <script src="app.js?v=5"></script>
   </body>
 </html>
