@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#161316"/>
+  <!-- Geometric kitsune-inspired Shiro "S" monogram -->
+  <path
+    d="M44 19H25.5C21.36 19 18 22.36 18 26.5C18 30.64 21.36 34 25.5 34H38.5C42.64 34 46 37.36 46 41.5C46 45.64 42.64 49 38.5 49H19"
+    stroke="#FAF7F5"
+    stroke-width="5.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Accent diamond / spark cut -->
+  <path d="M46 15L50 19L46 23L42 19L46 15Z" fill="#C21867"/>
+</svg>

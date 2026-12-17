@@ -78,12 +78,11 @@ h1, h2, h3 {
   font-size: 19px;
 }
 
-.brand-mark {
-  width: 12px;
-  height: 12px;
-  border-radius: 3px;
-  background: var(--accent);
-  transition: background 0.25s ease;
+.brand-logo {
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
 }
 
 .brand-sub {
