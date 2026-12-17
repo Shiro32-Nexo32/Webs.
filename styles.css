@@ -261,6 +261,24 @@ h1, h2, h3 {
   font-weight: 500;
 }
 
+.about-mail,
+.inline-mail {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.about-mail:hover,
+.inline-mail:hover {
+  text-decoration: underline;
+}
+
+.support-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 /* DIAL SECTION */
 .dial-section {
   padding: 44px 0 36px;
