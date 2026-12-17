@@ -69,8 +69,9 @@ window.PROJECTS = [
       meta: "Android APK · Proximamente en Releases",
     },
     media: {
-      type: "smartdrive-preview",
-      alt: "Vista esquematica del dashboard 75/25 de Smart Drive",
+      type: "image",
+      src: "assets/projects/smart-drive.jpg",
+      alt: "Captura real de Smart Drive en pantalla dividida junto a Google Maps",
     },
   },
   {
@@ -98,11 +99,9 @@ window.PROJECTS = [
       meta: "Web en vivo · Version de archivo",
     },
     media: {
-      type: "web-preview",
-      badge: "KOI TRACKER · MKOI",
-      title: "Seguimiento MKOI",
-      subtitle: "Web interactiva en TypeScript · Archivo",
-      urlLabel: "shiro32-nexo32.github.io/KOI",
+      type: "image",
+      src: "assets/projects/koi-tracker.jpg",
+      alt: "Captura real de KOI Tracker mostrando el panel de SoloQ",
     },
   },
   {
@@ -130,11 +129,9 @@ window.PROJECTS = [
       meta: "Web en vivo · Version de archivo",
     },
     media: {
-      type: "web-preview",
-      badge: "LEAGUE OF FRIENDS · PURE EDITION",
-      title: "League of Colegones",
-      subtitle: "Web clasica en HTML/CSS/JS · Archivo",
-      urlLabel: "shiro32-nexo32.github.io/League-of-Colegones-autistas",
+      type: "image",
+      src: "assets/projects/league-colegones.jpg",
+      alt: "Captura real de League of Colegones mostrando el ranking del grupo",
     },
   },
 ];
