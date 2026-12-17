@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shiro — Software y Proyectos</title>
+    <title>Shiro — Software, Android y Videojuegos Indies</title>
     <meta
       name="description"
-      content="Portafolio interactivo de aplicaciones de escritorio y Android desarrolladas por Shiro32-Nexo32."
+      content="Portafolio de Shiro32-Nexo32: estudiante de Ingenieria Informatica creando software de escritorio, apps Android y videojuegos indies."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,9 +24,18 @@
           <span>Shiro<span class="brand-sub">.dev</span></span>
         </a>
         <nav class="topbar-nav" aria-label="Navegación principal">
+          <a href="#sobre-mi">Sobre mi</a>
           <a href="#proyectos">Proyectos</a>
-          <a href="#apoyo">Apoyar</a>
-          <a id="github-profile-link" href="https://github.com/Shiro32-Nexo32" target="_blank" rel="noopener">
+          <a class="nav-kofi" id="kofi-top-link" href="https://ko-fi.com/" target="_blank" rel="noopener">
+            Ko-fi
+          </a>
+          <a
+            class="nav-github"
+            id="github-profile-link"
+            href="https://github.com/Shiro32-Nexo32"
+            target="_blank"
+            rel="noopener"
+          >
             GitHub
           </a>
         </nav>
@@ -34,15 +43,86 @@
     </header>
 
     <main id="top">
+      <!-- PRIMERA CARA: SOBRE MI -->
+      <section class="about-section" id="sobre-mi" aria-label="Presentación personal">
+        <div class="container about-layout">
+          <div class="about-copy">
+            <p class="mono-kicker">INGENIERIA INFORMATICA · SOFTWARE &amp; INDIE DEV</p>
+            <h1>Hola, soy Shiro. Construyo software por gusto propio.</h1>
+            <p class="about-text">
+              Soy estudiante de <strong>Ingenieria Informatica</strong>. Entre clases y trabajo,
+              aprovecho mi tiempo libre para diseñar y programar herramientas de escritorio,
+              aplicaciones Android y videojuegos indies de manera autonoma.
+            </p>
+            <p class="about-text">
+              Me gusta hacer cosas utiles que se sientan rapidas, limpias y sin suscripciones
+              detras. Todo lo que ves aqui abajo nace de probar ideas reales y pulirlas hasta
+              que se pueden usar cada dia.
+            </p>
+            <div class="about-actions">
+              <a
+                class="btn-github-main"
+                id="about-github-btn"
+                href="https://github.com/Shiro32-Nexo32"
+                target="_blank"
+                rel="noopener"
+              >
+                Ir a mi GitHub
+              </a>
+              <a class="btn-outline" href="#proyectos">Ver proyectos</a>
+              <a
+                class="btn-outline"
+                id="about-kofi-btn"
+                href="https://ko-fi.com/"
+                target="_blank"
+                rel="noopener"
+              >
+                Invitar a un cafe
+              </a>
+            </div>
+          </div>
+
+          <aside class="about-card" aria-label="Ficha de desarrollador">
+            <div class="about-card-head">
+              <img
+                id="about-avatar"
+                src="https://github.com/Shiro32-Nexo32.png"
+                alt="Avatar de Shiro32-Nexo32 en GitHub"
+                width="72"
+                height="72"
+              />
+              <div>
+                <p class="about-name">Shiro</p>
+                <p class="about-handle mono">@Shiro32-Nexo32</p>
+              </div>
+            </div>
+            <dl class="about-facts">
+              <div>
+                <dt class="mono">Formacion</dt>
+                <dd>Ingenieria Informatica</dd>
+              </div>
+              <div>
+                <dt class="mono">Enfoque</dt>
+                <dd>Software util, apps Android y videojuegos indies</dd>
+              </div>
+              <div>
+                <dt class="mono">Filosofia</dt>
+                <dd>Codigo abierto, ejecucion directa y coste 0 €</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
       <!-- DIAL GIRATORIO DE PROYECTOS -->
       <section class="dial-section" id="proyectos" aria-label="Selector giratorio de proyectos">
         <div class="container dial-layout">
           <div class="dial-intro">
-            <p class="mono-kicker">INDICE INTERACTIVO · <span id="dial-counter">01 / 02</span></p>
-            <h1>Software hecho para usarse cada dia.</h1>
+            <p class="mono-kicker">INDICE INTERACTIVO · <span id="dial-counter">01 / 04</span></p>
+            <h2>Explora cada proyecto.</h2>
             <p class="lead">
-              Herramientas de escritorio y Android construidas sin intermediarios ni suscripciones.
-              Gira el selector o usa las flechas para explorar cada proyecto y descargar su ejecutable.
+              Gira el selector o usa las flechas para cambiar entre mis proyectos principales y
+              webs anteriores, ver como funcionan y descargar sus ejecutables.
             </p>
             <div class="dial-controls">
               <button class="dial-step" id="prev-project" type="button" aria-label="Proyecto anterior">
@@ -54,7 +134,7 @@
             </div>
           </div>
 
-          <div class="dial-stage" id="dial-stage" title="Gira con la rueda del ratón o haz clic en un proyecto">
+          <div class="dial-stage" id="dial-stage" title="Gira con la rueda del raton o haz clic en un proyecto">
             <div class="dial-housing">
               <div class="dial-pointer" aria-hidden="true"></div>
               <div class="dial-wheel" id="dial-wheel">
@@ -134,7 +214,7 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>Shiro32-Nexo32 · Código abierto bajo licencias libres en GitHub</p>
+        <p>Shiro32-Nexo32 · Codigo abierto bajo licencias libres en GitHub</p>
         <div class="footer-links">
           <a id="footer-github" href="https://github.com/Shiro32-Nexo32" target="_blank" rel="noopener">GitHub</a>
           <a id="footer-taberna" href="./taberna/">La Taberna de RuMaku</a>

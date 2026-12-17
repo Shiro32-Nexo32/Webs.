@@ -6,8 +6,8 @@ window.SITE_CONFIG = {
   author: "Shiro",
   handle: "Shiro32-Nexo32",
   githubProfile: "https://github.com/Shiro32-Nexo32",
-  // Crea tu cuenta gratis en https://ko-fi.com (acepta Visa/Mastercard y permite retirar a tu cuenta)
-  // y sustituye esta URL por la tuya (ej. "https://ko-fi.com/shiro32"):
+  avatarUrl: "https://github.com/Shiro32-Nexo32.png",
+  // Sustituye por tu URL real de Ko-fi (ej. "https://ko-fi.com/shiro32") y pon kofiConfigured: true
   kofiUrl: "https://ko-fi.com/",
   kofiConfigured: false,
   tabernaUrl: "./taberna/",
@@ -66,11 +66,75 @@ window.PROJECTS = [
     download: {
       label: "Ver APK y lanzamientos",
       url: "https://github.com/Shiro32-Nexo32/SmartDrive/releases",
-      meta: "Android APK · Sube tu APK en Releases",
+      meta: "Android APK · Proximamente en Releases",
     },
     media: {
       type: "smartdrive-preview",
       alt: "Vista esquematica del dashboard 75/25 de Smart Drive",
+    },
+  },
+  {
+    id: "koi-tracker",
+    shortName: "KOI Tracker",
+    version: "Web · Archivo",
+    platform: "Web / TypeScript",
+    category: "Proyecto web anterior",
+    accent: "#5B3FD9",
+    accentSoft: "#EFEAFE",
+    tagline: "Seguimiento de Movistar KOI (MKOI) en un hub web propio.",
+    pitch:
+      "Aplicacion web centrada en seguir la actualidad y partidas de KOI / MKOI. Aunque ya tiene un tiempo sin actualizarse, fue uno de los proyectos web con los que mas disfrute diseñando interfaz y estructura.",
+    highlights: [
+      "Interfaz web dedicada construida con TypeScript.",
+      "Desplegada en abierto tanto en Vercel como en GitHub Pages.",
+      "Codigo fuente completo disponible para consultar en GitHub.",
+    ],
+    stack: ["TypeScript", "Web", "GitHub Pages"],
+    repoUrl: "https://github.com/Shiro32-Nexo32/KOI",
+    liveUrl: "https://shiro32-nexo32.github.io/KOI/",
+    download: {
+      label: "Abrir KOI Tracker",
+      url: "https://shiro32-nexo32.github.io/KOI/",
+      meta: "Web en vivo · Version de archivo",
+    },
+    media: {
+      type: "web-preview",
+      badge: "KOI TRACKER · MKOI",
+      title: "Seguimiento MKOI",
+      subtitle: "Web interactiva en TypeScript · Archivo",
+      urlLabel: "shiro32-nexo32.github.io/KOI",
+    },
+  },
+  {
+    id: "league-of-friends",
+    shortName: "League of Colegones",
+    version: "Web · Archivo",
+    platform: "HTML / CSS / JS",
+    category: "Proyecto web anterior",
+    accent: "#B45309",
+    accentSoft: "#FEF3C7",
+    tagline: "League of Friends — Pure Edition para el grupo de colegas.",
+    pitch:
+      "Web hecha a mano para organizar y picar al grupo de amigos con estadisticas y estética propia. Es un proyecto antiguo que ya no se actualiza, pero sigue en linea como recuerdo de todo lo que se curro.",
+    highlights: [
+      "Construida desde cero en HTML, CSS y JavaScript puro.",
+      "Diseño tematico completo pensado para el grupo de amigos.",
+      "Publicada directamente en GitHub Pages.",
+    ],
+    stack: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+    repoUrl: "https://github.com/Shiro32-Nexo32/League-of-Colegones-autistas",
+    liveUrl: "https://shiro32-nexo32.github.io/League-of-Colegones-autistas/",
+    download: {
+      label: "Abrir League of Friends",
+      url: "https://shiro32-nexo32.github.io/League-of-Colegones-autistas/",
+      meta: "Web en vivo · Version de archivo",
+    },
+    media: {
+      type: "web-preview",
+      badge: "LEAGUE OF FRIENDS · PURE EDITION",
+      title: "League of Colegones",
+      subtitle: "Web clasica en HTML/CSS/JS · Archivo",
+      urlLabel: "shiro32-nexo32.github.io/League-of-Colegones-autistas",
     },
   },
 ];

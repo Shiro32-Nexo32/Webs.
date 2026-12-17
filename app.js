@@ -32,20 +32,30 @@
   const projVisual = document.getElementById("proj-visual");
 
   const kofiLink = document.getElementById("kofi-link");
+  const kofiTopLink = document.getElementById("kofi-top-link");
+  const aboutKofiBtn = document.getElementById("about-kofi-btn");
   const kofiNote = document.getElementById("kofi-note");
   const githubProfileLink = document.getElementById("github-profile-link");
+  const aboutGithubBtn = document.getElementById("about-github-btn");
+  const aboutAvatar = document.getElementById("about-avatar");
   const footerGithub = document.getElementById("footer-github");
   const footerTaberna = document.getElementById("footer-taberna");
 
   if (config.githubProfile) {
     githubProfileLink.href = config.githubProfile;
+    aboutGithubBtn.href = config.githubProfile;
     footerGithub.href = config.githubProfile;
+  }
+  if (config.avatarUrl) {
+    aboutAvatar.src = config.avatarUrl;
   }
   if (config.tabernaUrl) {
     footerTaberna.href = config.tabernaUrl;
   }
   if (config.kofiUrl) {
     kofiLink.href = config.kofiUrl;
+    kofiTopLink.href = config.kofiUrl;
+    aboutKofiBtn.href = config.kofiUrl;
   }
   if (config.kofiConfigured === false) {
     kofiNote.hidden = false;
@@ -92,6 +102,24 @@
       img.alt = project.media.alt || project.shortName;
       img.loading = "lazy";
       projVisual.appendChild(img);
+      return;
+    }
+
+    if (project.media && project.media.type === "web-preview") {
+      const web = document.createElement("div");
+      web.className = "web-mock";
+      web.innerHTML = `
+        <div class="web-mock-bar">
+          <span>${project.media.badge || ""}</span>
+          <span>GitHub Pages</span>
+        </div>
+        <div class="web-mock-body">
+          <strong>${project.media.title || project.shortName}</strong>
+          <p>${project.media.subtitle || ""}</p>
+        </div>
+        <span class="web-mock-url">${project.media.urlLabel || ""}</span>
+      `;
+      projVisual.appendChild(web);
       return;
     }
 
