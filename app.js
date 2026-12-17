@@ -1,4 +1,25 @@
 (function () {
+  const THEME_KEY = "shiro_theme";
+  const themeToggle = document.getElementById("theme-toggle");
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    if (themeToggle) {
+      themeToggle.textContent = theme === "dark" ? "Modo claro" : "Modo oscuro";
+    }
+  }
+
+  const savedTheme = localStorage.getItem(THEME_KEY) || "dark";
+  applyTheme(savedTheme);
+
+  if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      localStorage.setItem(THEME_KEY, next);
+      applyTheme(next);
+    });
+  }
+
   const config = window.SITE_CONFIG || {};
   const projects = Array.isArray(window.PROJECTS) ? window.PROJECTS : [];
   if (projects.length === 0) return;

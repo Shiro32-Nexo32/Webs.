@@ -8,8 +8,8 @@ window.SITE_CONFIG = {
   githubProfile: "https://github.com/Shiro32-Nexo32",
   avatarUrl: "https://github.com/Shiro32-Nexo32.png",
   // Sustituye por tu URL real de Ko-fi (ej. "https://ko-fi.com/shiro32") y pon kofiConfigured: true
-  kofiUrl: "https://ko-fi.com/",
-  kofiConfigured: false,
+  kofiUrl: "https://ko-fi.com/shiro32",
+  kofiConfigured: true,
   tabernaUrl: "./taberna/",
 };
 
