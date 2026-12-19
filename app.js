@@ -9,7 +9,8 @@
     }
   }
 
-  const savedTheme = localStorage.getItem(THEME_KEY) || "dark";
+  const rawTheme = localStorage.getItem(THEME_KEY);
+  const savedTheme = rawTheme === "light" ? "light" : "dark";
   applyTheme(savedTheme);
 
   if (themeToggle) {
@@ -23,6 +24,33 @@
   const config = window.SITE_CONFIG || {};
   const projects = Array.isArray(window.PROJECTS) ? window.PROJECTS : [];
   if (projects.length === 0) return;
+
+  function safeUrl(value, allowRelative = false) {
+    if (typeof value !== "string") return null;
+    const trimmed = value.trim();
+    if (allowRelative && (trimmed.startsWith("./") || trimmed.startsWith("assets/"))) {
+      return trimmed;
+    }
+    try {
+      const parsed = new URL(trimmed, window.location.origin);
+      return parsed.protocol === "https:" ? parsed.href : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function safeHexColor(value, fallback) {
+    return typeof value === "string" && /^#[0-9a-fA-F]{3,8}$/.test(value.trim())
+      ? value.trim()
+      : fallback;
+  }
+
+  function makeEl(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
 
   let activeIndex = 0;
   let currentRotation = 0;
@@ -62,21 +90,25 @@
   const footerGithub = document.getElementById("footer-github");
   const footerTaberna = document.getElementById("footer-taberna");
 
-  if (config.githubProfile) {
-    if (githubProfileLink) githubProfileLink.href = config.githubProfile;
-    if (aboutGithubBtn) aboutGithubBtn.href = config.githubProfile;
-    if (footerGithub) footerGithub.href = config.githubProfile;
+  const safeGithub = safeUrl(config.githubProfile);
+  if (safeGithub) {
+    if (githubProfileLink) githubProfileLink.href = safeGithub;
+    if (aboutGithubBtn) aboutGithubBtn.href = safeGithub;
+    if (footerGithub) footerGithub.href = safeGithub;
   }
-  if (config.avatarUrl && aboutAvatar) {
-    aboutAvatar.src = config.avatarUrl;
+  const safeAvatar = safeUrl(config.avatarUrl);
+  if (safeAvatar && aboutAvatar) {
+    aboutAvatar.src = safeAvatar;
   }
-  if (config.tabernaUrl && footerTaberna) {
-    footerTaberna.href = config.tabernaUrl;
+  const safeTaberna = safeUrl(config.tabernaUrl, true);
+  if (safeTaberna && footerTaberna) {
+    footerTaberna.href = safeTaberna;
   }
-  if (config.kofiUrl) {
-    if (kofiLink) kofiLink.href = config.kofiUrl;
-    if (kofiTopLink) kofiTopLink.href = config.kofiUrl;
-    if (aboutKofiBtn) aboutKofiBtn.href = config.kofiUrl;
+  const safeKofi = safeUrl(config.kofiUrl);
+  if (safeKofi) {
+    if (kofiLink) kofiLink.href = safeKofi;
+    if (kofiTopLink) kofiTopLink.href = safeKofi;
+    if (aboutKofiBtn) aboutKofiBtn.href = safeKofi;
   }
   if (config.kofiConfigured === false && kofiNote) {
     kofiNote.hidden = false;
@@ -116,30 +148,31 @@
   });
 
   function renderVisual(project) {
-    projVisual.innerHTML = "";
+    projVisual.replaceChildren();
     if (project.media && project.media.type === "image") {
+      const imgSrc = safeUrl(project.media.src, true);
+      if (!imgSrc) return;
       const img = document.createElement("img");
-      img.src = project.media.src;
-      img.alt = project.media.alt || project.shortName;
+      img.src = imgSrc;
+      img.alt = project.media.alt || project.shortName || "";
       img.loading = "lazy";
       projVisual.appendChild(img);
       return;
     }
 
     if (project.media && project.media.type === "web-preview") {
-      const web = document.createElement("div");
-      web.className = "web-mock";
-      web.innerHTML = `
-        <div class="web-mock-bar">
-          <span>${project.media.badge || ""}</span>
-          <span>GitHub Pages</span>
-        </div>
-        <div class="web-mock-body">
-          <strong>${project.media.title || project.shortName}</strong>
-          <p>${project.media.subtitle || ""}</p>
-        </div>
-        <span class="web-mock-url">${project.media.urlLabel || ""}</span>
-      `;
+      const web = makeEl("div", "web-mock");
+      const bar = makeEl("div", "web-mock-bar");
+      bar.append(
+        makeEl("span", "", project.media.badge || ""),
+        makeEl("span", "", "GitHub Pages")
+      );
+      const body = makeEl("div", "web-mock-body");
+      body.append(
+        makeEl("strong", "", project.media.title || project.shortName || ""),
+        makeEl("p", "", project.media.subtitle || "")
+      );
+      web.append(bar, body, makeEl("span", "web-mock-url", project.media.urlLabel || ""));
       projVisual.appendChild(web);
       return;
     }
@@ -182,8 +215,8 @@
   }
 
   function applyProject(project, idx) {
-    document.documentElement.style.setProperty("--accent", project.accent || "#C21867");
-    document.documentElement.style.setProperty("--accent-soft", project.accentSoft || "#FCE7F1");
+    document.documentElement.style.setProperty("--accent", safeHexColor(project.accent, "#C21867"));
+    document.documentElement.style.setProperty("--accent-soft", safeHexColor(project.accentSoft, "#FCE7F1"));
 
     const num = String(idx + 1).padStart(2, "0");
     const total = String(projects.length).padStart(2, "0");
@@ -199,14 +232,14 @@
     projTagline.textContent = project.tagline;
     projPitch.textContent = project.pitch;
 
-    projHighlights.innerHTML = "";
+    projHighlights.replaceChildren();
     (project.highlights || []).forEach((item) => {
       const li = document.createElement("li");
       li.textContent = item;
       projHighlights.appendChild(li);
     });
 
-    projStack.innerHTML = "";
+    projStack.replaceChildren();
     (project.stack || []).forEach((tech) => {
       const chip = document.createElement("span");
       chip.className = "stack-chip";
@@ -214,9 +247,10 @@
       projStack.appendChild(chip);
     });
 
-    if (project.download && project.download.url) {
+    const safeDownloadUrl = project.download ? safeUrl(project.download.url) : null;
+    if (safeDownloadUrl) {
       projDownload.hidden = false;
-      projDownload.href = project.download.url;
+      projDownload.href = safeDownloadUrl;
       projDownload.textContent = project.download.label || "Descargar";
       projDownloadMeta.textContent = project.download.meta || "";
     } else {
@@ -224,11 +258,13 @@
       projDownloadMeta.textContent = "";
     }
 
-    projRepo.href = project.repoUrl;
+    const safeRepoUrl = safeUrl(project.repoUrl);
+    if (safeRepoUrl) projRepo.href = safeRepoUrl;
 
-    if (project.liveUrl) {
+    const safeLiveUrl = safeUrl(project.liveUrl);
+    if (safeLiveUrl) {
       projLive.hidden = false;
-      projLive.href = project.liveUrl;
+      projLive.href = safeLiveUrl;
     } else {
       projLive.hidden = true;
     }

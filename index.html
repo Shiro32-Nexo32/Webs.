@@ -3,6 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://github.com https://avatars.githubusercontent.com data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Shiro — Software, Android y Videojuegos Indies</title>
     <link rel="icon" type="image/svg+xml" href="assets/shiro-logo.svg?v=8" />
     <meta
@@ -31,7 +36,7 @@
           <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar tema">
             Modo claro
           </button>
-          <a class="nav-kofi" id="kofi-top-link" href="https://ko-fi.com/" target="_blank" rel="noopener">
+          <a class="nav-kofi" id="kofi-top-link" href="https://ko-fi.com/" target="_blank" rel="noopener noreferrer">
             Ko-fi
           </a>
           <a
@@ -39,7 +44,7 @@
             id="github-profile-link"
             href="https://github.com/Shiro32-Nexo32"
             target="_blank"
-            rel="noopener"
+            rel="noopener noreferrer"
           >
             GitHub
           </a>
@@ -69,7 +74,7 @@
                 id="about-github-btn"
                 href="https://github.com/Shiro32-Nexo32"
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
               >
                 Ir a mi GitHub
               </a>
@@ -84,7 +89,7 @@
                 id="about-kofi-btn"
                 href="https://ko-fi.com/"
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
               >
                 Apoyar en Ko-fi
               </a>
@@ -133,7 +138,7 @@
                     class="about-mail"
                     href="https://solo.to/nexo32"
                     target="_blank"
-                    rel="noopener"
+                    rel="noopener noreferrer"
                   >
                     Todas mis redes sociales (solo.to/nexo32)
                   </a>
@@ -207,13 +212,13 @@
               <div class="stack-row" id="proj-stack"></div>
 
               <div class="action-row">
-                <a class="btn-download" id="proj-download" href="#" target="_blank" rel="noopener">
+                <a class="btn-download" id="proj-download" href="#" target="_blank" rel="noopener noreferrer">
                   Descargar
                 </a>
-                <a class="btn-repo" id="proj-repo" href="#" target="_blank" rel="noopener">
+                <a class="btn-repo" id="proj-repo" href="#" target="_blank" rel="noopener noreferrer">
                   Repositorio GitHub
                 </a>
-                <a class="btn-live" id="proj-live" href="#" target="_blank" rel="noopener" hidden>
+                <a class="btn-live" id="proj-live" href="#" target="_blank" rel="noopener noreferrer" hidden>
                   Ver web
                 </a>
               </div>
@@ -245,7 +250,7 @@
               >
                 Hacer encargo
               </a>
-              <a class="btn-kofi" id="kofi-link" href="https://ko-fi.com/" target="_blank" rel="noopener">
+              <a class="btn-kofi" id="kofi-link" href="https://ko-fi.com/" target="_blank" rel="noopener noreferrer">
                 Apoyar / Pagar en Ko-fi
               </a>
             </div>
@@ -261,9 +266,9 @@
       <div class="container footer-inner">
         <p>Shiro32-Nexo32 · Codigo abierto bajo licencias libres en GitHub</p>
         <div class="footer-links">
-          <a href="https://solo.to/nexo32" target="_blank" rel="noopener">Todas mis redes sociales</a>
+          <a href="https://solo.to/nexo32" target="_blank" rel="noopener noreferrer">Todas mis redes sociales</a>
           <a href="mailto:encargosshiro@gmail.com?subject=Hacer%20encargo%20de%20software">Hacer encargo</a>
-          <a id="footer-github" href="https://github.com/Shiro32-Nexo32" target="_blank" rel="noopener">GitHub</a>
+          <a id="footer-github" href="https://github.com/Shiro32-Nexo32" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a id="footer-taberna" href="./taberna/">La Taberna de RuMaku</a>
         </div>
       </div>
