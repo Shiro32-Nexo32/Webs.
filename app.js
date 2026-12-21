@@ -333,6 +333,18 @@
 
   selectProject(0, false);
 
+  // Clicking a quick-index catalog card selects that project on the dial
+  document.querySelectorAll("[data-select-project]").forEach((card) => {
+    card.addEventListener("click", (event) => {
+      if (event.target.closest("a")) return;
+      const idx = Number(card.getAttribute("data-select-project"));
+      if (Number.isNaN(idx)) return;
+      selectProject(idx);
+      const target = document.getElementById("proyectos");
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
   // Scroll reveal for sections and cards
   const revealEls = document.querySelectorAll("[data-reveal]");
   if ("IntersectionObserver" in window && revealEls.length > 0) {

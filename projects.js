@@ -1,5 +1,5 @@
 /**
- * Configuracion central del portafolio.
+ * Configuración central del portafolio.
  * Para añadir un proyecto nuevo, agrega un objeto al array `PROJECTS` y haz push.
  */
 window.SITE_CONFIG = {
@@ -7,9 +7,7 @@ window.SITE_CONFIG = {
   handle: "Shiro32-Nexo32",
   githubProfile: "https://github.com/Shiro32-Nexo32",
   avatarUrl: "https://github.com/Shiro32-Nexo32.png",
-  // Sustituye por tu URL real de Ko-fi (ej. "https://ko-fi.com/shiro32") y pon kofiConfigured: true
   kofiUrl: "https://ko-fi.com/shiro32",
-  kofiConfigured: true,
   tabernaUrl: "./taberna/",
 };
 
@@ -22,13 +20,13 @@ window.PROJECTS = [
     category: "Escritorio interactivo",
     accent: "#C21867",
     accentSoft: "#FCE7F1",
-    tagline: "Tu escritorio. Tus reglas. Una isla siempre a mano.",
+    tagline: "Tu escritorio, siempre accesible desde una isla ligera.",
     pitch:
-      "Convierte la parte superior de Windows en una barra viva con calendario, tareas, notas rapidas, control de Spotify, modos automaticos y control remoto desde el movil por Wi-Fi.",
+      "Resuelve tener calendario, tareas, notas rápidas y control de Spotify repartidos en varias ventanas: los reúne en una barra superior en Windows que no roba el foco y añade control remoto desde el móvil por Wi-Fi local.",
     highlights: [
-      "Isla flotante ligera sobre cualquier ventana sin robar el foco.",
-      "Integracion directa con Spotify, lista de tareas y notas rapidas.",
-      "Modos automaticos segun actividad y control remoto desde el telefono en red local.",
+      "Arquitectura Electron ligera pensada para mantenerse siempre visible sin interrumpir el trabajo.",
+      "Integración con Spotify, agenda local o Google Calendar, tareas y notas autoguardadas.",
+      "Servidor local opcional en la misma red Wi-Fi para controlar audio, apps y presentaciones desde el móvil sin cuentas.",
     ],
     stack: ["Electron", "JavaScript", "Windows", "Wi-Fi Local"],
     repoUrl: "https://github.com/Shiro32-Nexo32/Kirbir",
@@ -47,18 +45,18 @@ window.PROJECTS = [
   {
     id: "smart-drive",
     shortName: "Smart Drive",
-    version: "v1.0 MVP",
+    version: "v0.22.3",
     platform: "Android 8+",
     category: "Pantalla de coche",
     accent: "#0B6E99",
     accentSoft: "#E6F4FA",
-    tagline: "Convierte cualquier movil Android en la pantalla multimedia de tu coche.",
+    tagline: "Convierte cualquier móvil Android en la pantalla multimedia del coche.",
     pitch:
-      "Launcher horizontal de conduccion pensado para minimizar distracciones: navegacion con Google Maps, control de Spotify, comandos de voz en español y lectura automatica de WhatsApp.",
+      "Evita comprar una radio nueva o pagar APIs de mapas: combina Android en horizontal junto a Google Maps (vía Intents y multiventana) con controles grandes para Spotify, voz local en español y lectura de WhatsApp sin guardar mensajes.",
     highlights: [
-      "Reparto visual 75 % navegacion y 25 % musica con controles grandes tactiles.",
-      "Comandos de voz push-to-talk en español para musica, rutas y modo descanso.",
-      "Lectura de WhatsApp por voz (TTS) en memoria sin guardar mensajes y Modo Descanso OLED.",
+      "Control multimedia vía MediaSessionManager y navegación por Intents (coste operativo 0 €).",
+      "Comandos de voz push-to-talk en español con SpeechRecognizer y parser determinista local.",
+      "NotificationListenerService + TextToSpeech en cola FIFO con foco de audio: lee WhatsApp en memoria sin historial ni servidores.",
     ],
     stack: ["Kotlin", "Jetpack Compose", "Material 3", "Android SDK"],
     repoUrl: "https://github.com/Shiro32-Nexo32/SmartDrive",
@@ -82,13 +80,13 @@ window.PROJECTS = [
     category: "Alarma 24/7 Twitch",
     accent: "#9146FF",
     accentSoft: "#EFEAFE",
-    tagline: "La alarma nuclear que si te despierta cuando abre directo.",
+    tagline: "Alarma 24/7 que te despierta cuando abre directo en Twitch.",
     pitch:
-      "Detector de directos en tiempo real mediante Twitch API + Cloudflare Workers + Firebase FCM con Ruleta de Memes animada, vibracion de alarma, flash estroboscopico, aviso en smartwatch y app de escritorio para Windows.",
+      "Detector de directos en tiempo real mediante Twitch API + Cloudflare Workers + Firebase FCM con Ruleta de Memes animada, vibración de alarma, flash estroboscópico, aviso en smartwatch y app de escritorio para Windows.",
     highlights: [
-      "Vigilante 24/7 en la nube que despierta el movil aunque este cerrado o bloqueado.",
-      "Ruleta de Memes personalizable con tu propio MP3, videos MP4 y enlace de Twitch.",
-      "Notificacion paralela para smartwatch y version Electron en bandeja para Windows.",
+      "Vigilante 24/7 en la nube (Cloudflare Workers + FCM) que despierta el móvil aunque esté cerrado o bloqueado.",
+      "Ruleta de Memes personalizable con tu propio MP3, vídeos MP4 y enlace de Twitch.",
+      "Notificación paralela para smartwatch y versión Electron en bandeja para Windows.",
     ],
     stack: ["Kotlin", "Firebase FCM", "Cloudflare Workers", "Electron"],
     repoUrl: "https://github.com/Shiro32-Nexo32/IlloJuanAlert",
@@ -112,13 +110,13 @@ window.PROJECTS = [
     category: "Proyecto web anterior",
     accent: "#5B3FD9",
     accentSoft: "#EFEAFE",
-    tagline: "Seguimiento de Movistar KOI (MKOI) en un hub web propio.",
+    tagline: "Panel de seguimiento de cuentas SoloQ para Movistar KOI (MKOI).",
     pitch:
-      "Aplicacion web centrada en seguir la actualidad y partidas de KOI / MKOI. Aunque ya tiene un tiempo sin actualizarse, fue uno de los proyectos web con los que mas disfrute diseñando interfaz y estructura.",
+      "Centraliza en una sola interfaz el estado de varias cuentas monitorizadas de KOI: rango actual, LP, forma reciente, historial de partidas y pool de campeones.",
     highlights: [
-      "Interfaz web dedicada construida con TypeScript.",
-      "Desplegada en abierto tanto en Vercel como en GitHub Pages.",
-      "Codigo fuente completo disponible para consultar en GitHub.",
+      "Modelado de datos y lógica de interfaz en TypeScript.",
+      "Despliegue estático en GitHub Pages y Vercel sin backend propio.",
+      "Código fuente abierto disponible para consultar en GitHub.",
     ],
     stack: ["TypeScript", "Web", "GitHub Pages"],
     repoUrl: "https://github.com/Shiro32-Nexo32/KOI",
@@ -142,12 +140,12 @@ window.PROJECTS = [
     category: "Proyecto web anterior",
     accent: "#B45309",
     accentSoft: "#FEF3C7",
-    tagline: "League of Friends — Pure Edition para el grupo de colegas.",
+    tagline: "League of Friends — Tablero de estadísticas para un grupo de jugadores.",
     pitch:
-      "Web hecha a mano para organizar y picar al grupo de amigos con estadisticas y estética propia. Es un proyecto antiguo que ya no se actualiza, pero sigue en linea como recuerdo de todo lo que se curro.",
+      "Construida sin frameworks para gestionar clasificación, historial de partidas, MVPs y estadísticas compartidas de un grupo cerrado de amigos.",
     highlights: [
-      "Construida desde cero en HTML, CSS y JavaScript puro.",
-      "Diseño tematico completo pensado para el grupo de amigos.",
+      "Implementación ligera desde cero en HTML, CSS y JavaScript puro.",
+      "Diseño temático propio con navegación por secciones e historial.",
       "Publicada directamente en GitHub Pages.",
     ],
     stack: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
