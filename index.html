@@ -20,7 +20,7 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=12" />
+    <link rel="stylesheet" href="styles.css?v=13" />
   </head>
   <body>
     <header class="topbar">
@@ -212,8 +212,8 @@
               <div class="stack-row" id="proj-stack"></div>
 
               <div class="action-row">
-                <a class="btn-download" id="proj-download" href="https://github.com/Shiro32-Nexo32/Kirbir/releases/download/v2.0.0/Kirby.Island.Setup.2.0.0.exe" target="_blank" rel="noopener noreferrer">
-                  Descargar instalador (.exe)
+                <a class="btn-download js-download-modal" id="proj-download" href="https://github.com/Shiro32-Nexo32/CronoBeat/releases/latest/download/CronoBeat.apk" target="_blank" rel="noopener noreferrer">
+                  Descargar APK (.apk)
                 </a>
                 <a class="btn-repo" id="proj-repo" href="https://github.com/Shiro32-Nexo32/Kirbir" target="_blank" rel="noopener noreferrer">
                   Repositorio GitHub
@@ -230,41 +230,56 @@
 
           <!-- ÍNDICE ESTÁTICO COMPLETO (visible sin JS y para lectura rápida) -->
           <div class="catalog-wrap" id="catalogo" data-reveal="up">
-            <p class="mono-kicker">RESUMEN RÁPIDO · LOS 5 PROYECTOS</p>
+            <p class="mono-kicker">RESUMEN RÁPIDO · LOS 6 PROYECTOS</p>
             <div class="catalog-grid">
               <article class="catalog-card" data-select-project="0">
                 <div class="catalog-head">
                   <span class="mono catalog-num">01</span>
-                  <span class="mono catalog-tag">Windows 10 / 11 · v2.0.0</span>
+                  <span class="mono catalog-tag">Android 8+ &amp; Web · v1.0.2</span>
                 </div>
-                <h3>Kirby Island</h3>
-                <p>Isla flotante para Windows con calendario, tareas, Spotify, modos automáticos y control remoto por Wi-Fi local.</p>
-                <p class="mono catalog-stack">Electron · JavaScript · Red local</p>
+                <h3>CronoBeat</h3>
+                <p>Juego musical familiar desde 1 solo móvil: 605 canciones verificadas, algoritmo 70/30 por gustos, equipos rotativos, sensor boca abajo y tutorial con voz.</p>
+                <p class="mono catalog-stack">React · TypeScript · Capacitor · APK</p>
                 <div class="catalog-links">
-                  <a href="https://github.com/Shiro32-Nexo32/Kirbir/releases/download/v2.0.0/Kirby.Island.Setup.2.0.0.exe" target="_blank" rel="noopener noreferrer">.exe</a>
-                  <a href="https://github.com/Shiro32-Nexo32/Kirbir" target="_blank" rel="noopener noreferrer">GitHub</a>
-                  <a href="https://shiro32-nexo32.github.io/Kirbir/" target="_blank" rel="noopener noreferrer">Web</a>
+                  <a class="js-download-modal" href="https://github.com/Shiro32-Nexo32/CronoBeat/releases/latest/download/CronoBeat.apk" target="_blank" rel="noopener noreferrer">.apk</a>
+                  <a href="https://github.com/Shiro32-Nexo32/CronoBeat" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <a href="https://shiro32-nexo32.github.io/CronoBeat/" target="_blank" rel="noopener noreferrer">Web</a>
                 </div>
               </article>
 
               <article class="catalog-card" data-select-project="1">
                 <div class="catalog-head">
                   <span class="mono catalog-num">02</span>
-                  <span class="mono catalog-tag">Android 8+ · v0.22.3</span>
+                  <span class="mono catalog-tag">Windows 10 / 11 · v2.0.0</span>
                 </div>
-                <h3>Smart Drive</h3>
-                <p>Dashboard horizontal de conducción junto a Google Maps, control Spotify vía MediaSession, voz local (es-ES) y lectura WhatsApp TTS en memoria.</p>
-                <p class="mono catalog-stack">Kotlin · Jetpack Compose · Material 3</p>
+                <h3>Kirby Island</h3>
+                <p>Isla flotante para Windows con calendario, tareas, Spotify, modos automáticos y control remoto por Wi-Fi local.</p>
+                <p class="mono catalog-stack">Electron · JavaScript · Red local</p>
                 <div class="catalog-links">
-                  <a href="https://github.com/Shiro32-Nexo32/SmartDrive/releases/latest/download/SmartDrive.apk" target="_blank" rel="noopener noreferrer">.apk</a>
-                  <a href="https://github.com/Shiro32-Nexo32/SmartDrive" target="_blank" rel="noopener noreferrer">GitHub</a>
-                  <a href="https://shiro32-nexo32.github.io/SmartDrive/" target="_blank" rel="noopener noreferrer">Web</a>
+                  <a class="js-download-modal" href="https://github.com/Shiro32-Nexo32/Kirbir/releases/download/v2.0.0/Kirby.Island.Setup.2.0.0.exe" target="_blank" rel="noopener noreferrer">.exe</a>
+                  <a href="https://github.com/Shiro32-Nexo32/Kirbir" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <a href="https://shiro32-nexo32.github.io/Kirbir/" target="_blank" rel="noopener noreferrer">Web</a>
                 </div>
               </article>
 
               <article class="catalog-card" data-select-project="2">
                 <div class="catalog-head">
                   <span class="mono catalog-num">03</span>
+                  <span class="mono catalog-tag">Android 8+ · v0.22.3</span>
+                </div>
+                <h3>Smart Drive</h3>
+                <p>Dashboard horizontal de conducción junto a Google Maps, control Spotify vía MediaSession, voz local (es-ES) y lectura WhatsApp TTS en memoria.</p>
+                <p class="mono catalog-stack">Kotlin · Jetpack Compose · Material 3</p>
+                <div class="catalog-links">
+                  <a class="js-download-modal" href="https://github.com/Shiro32-Nexo32/SmartDrive/releases/latest/download/SmartDrive.apk" target="_blank" rel="noopener noreferrer">.apk</a>
+                  <a href="https://github.com/Shiro32-Nexo32/SmartDrive" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <a href="https://shiro32-nexo32.github.io/SmartDrive/" target="_blank" rel="noopener noreferrer">Web</a>
+                </div>
+              </article>
+
+              <article class="catalog-card" data-select-project="3">
+                <div class="catalog-head">
+                  <span class="mono catalog-num">04</span>
                   <span class="mono catalog-tag">Android &amp; Windows · v2.0</span>
                 </div>
                 <h3>IlloJuan Alert</h3>
@@ -276,9 +291,9 @@
                 </div>
               </article>
 
-              <article class="catalog-card" data-select-project="3">
+              <article class="catalog-card" data-select-project="4">
                 <div class="catalog-head">
-                  <span class="mono catalog-num">04</span>
+                  <span class="mono catalog-num">05</span>
                   <span class="mono catalog-tag">Web · Archivo</span>
                 </div>
                 <h3>KOI Tracker (MKOI)</h3>
@@ -290,9 +305,9 @@
                 </div>
               </article>
 
-              <article class="catalog-card" data-select-project="4">
+              <article class="catalog-card" data-select-project="5">
                 <div class="catalog-head">
-                  <span class="mono catalog-num">05</span>
+                  <span class="mono catalog-num">06</span>
                   <span class="mono catalog-tag">Web · Archivo</span>
                 </div>
                 <h3>League of Colegones</h3>
@@ -377,7 +392,26 @@
       </div>
     </footer>
 
-    <script src="projects.js?v=12"></script>
-    <script src="app.js?v=12"></script>
+    <!-- KO-FI MONSTER DOWNLOAD MODAL -->
+    <div class="dl-modal-backdrop" id="dl-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="dl-modal-title">
+      <div class="dl-modal">
+        <button class="dl-modal-close" id="dl-modal-close" type="button" aria-label="Cerrar y descargar">✕</button>
+        <img class="dl-modal-icon" src="assets/shiro-logo.svg?v=12" alt="Shiro.dev" width="58" height="58" />
+        <h3 id="dl-modal-title">¿Me regalarías una Monster a cambio de este software? 🥤</h3>
+        <p id="dl-modal-desc">
+          Todo el software de Shiro.dev es 100 % gratuito, sin anuncios propios y de código
+          abierto. Si te resulta útil, puedes invitarme a una Monster antes de descargar.
+        </p>
+        <button class="dl-modal-kofi-btn" id="dl-modal-kofi" type="button">
+          ⚡ Regalar una Monster en Ko-fi
+        </button>
+        <button class="dl-modal-skip-btn" id="dl-modal-skip" type="button">
+          Continuar a la descarga gratis →
+        </button>
+      </div>
+    </div>
+
+    <script src="projects.js?v=13"></script>
+    <script src="app.js?v=13"></script>
   </body>
 </html>

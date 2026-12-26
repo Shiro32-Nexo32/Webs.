@@ -365,4 +365,66 @@
   } else {
     revealEls.forEach((el) => el.classList.add("is-visible"));
   }
+
+  // Ko-fi Monster download modal for .apk / .exe downloads on the main portfolio
+  const dlBackdrop = document.getElementById("dl-modal-backdrop");
+  const dlClose = document.getElementById("dl-modal-close");
+  const dlSkip = document.getElementById("dl-modal-skip");
+  const dlKofi = document.getElementById("dl-modal-kofi");
+  let pendingDownloadUrl = "";
+
+  function isDirectDownload(url) {
+    return /\.(apk|exe)(\?|$)/i.test(url) || /\/releases\/(latest\/)?download\//i.test(url);
+  }
+
+  function triggerDownload(url) {
+    const safe = safeUrl(url);
+    if (!safe) return;
+    const a = document.createElement("a");
+    a.href = safe;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.download = "";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+
+  function closeModalAndDownload() {
+    if (dlBackdrop) dlBackdrop.classList.remove("open");
+    const url = pendingDownloadUrl;
+    pendingDownloadUrl = "";
+    if (url) triggerDownload(url);
+  }
+
+  if (dlBackdrop) {
+    document.addEventListener("click", (event) => {
+      const link = event.target.closest(".js-download-modal");
+      if (!link) return;
+      const href = link.getAttribute("href") || "";
+      if (!isDirectDownload(href)) return;
+      event.preventDefault();
+      pendingDownloadUrl = href;
+      dlBackdrop.classList.add("open");
+    });
+
+    if (dlKofi) {
+      dlKofi.addEventListener("click", () => {
+        const kofiTarget = safeKofi || "https://ko-fi.com/shiro32";
+        window.open(kofiTarget, "_blank", "noopener,noreferrer");
+        closeModalAndDownload();
+      });
+    }
+
+    if (dlClose) dlClose.addEventListener("click", closeModalAndDownload);
+    if (dlSkip) dlSkip.addEventListener("click", closeModalAndDownload);
+    dlBackdrop.addEventListener("click", (event) => {
+      if (event.target === dlBackdrop) closeModalAndDownload();
+    });
+    window.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && dlBackdrop.classList.contains("open")) {
+        closeModalAndDownload();
+      }
+    });
+  }
 })();
