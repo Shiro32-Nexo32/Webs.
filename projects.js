@@ -15,7 +15,7 @@ window.PROJECTS = [
   {
     id: "cronobeat",
     shortName: "CronoBeat",
-    version: "v1.0.0",
+    version: "v1.0.1",
     platform: "Android 8+ & Web",
     category: "Juego musical familiar",
     accent: "#FF2E93",
@@ -34,7 +34,7 @@ window.PROJECTS = [
     download: {
       label: "Descargar APK (.apk)",
       url: "https://github.com/Shiro32-Nexo32/CronoBeat/releases/latest/download/CronoBeat.apk",
-      meta: "Android 8+ · Release v1.0.0",
+      meta: "Android 8+ · Release v1.0.1",
     },
     media: {
       type: "image",
