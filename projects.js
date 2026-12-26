@@ -13,6 +13,36 @@ window.SITE_CONFIG = {
 
 window.PROJECTS = [
   {
+    id: "cronobeat",
+    shortName: "CronoBeat",
+    version: "v1.0.0",
+    platform: "Android 8+ & Web",
+    category: "Juego musical familiar",
+    accent: "#FF2E93",
+    accentSoft: "#FCE7F1",
+    tagline: "Juego musical familiar en 1 solo móvil, adaptado a cada edad.",
+    pitch:
+      "Digitaliza el clásico juego de línea temporal musical sin cartas ni servidores: incluye 605 canciones verificadas, algoritmo 70/30 por perfiles y rotación automática en equipos, escucha oculta por estribillo con sensor boca abajo, apuestas con fichas y tutorial manos libres con voz.",
+    highlights: [
+      "Algoritmo 70/30 por edades/estilos (Peques, Rock, Españolitos, Melendi, Hippies, RAC105, Moderna...) con cooldown anti-repetición en equipos.",
+      "Reproducción legal oculta vía YouTube (arranque por estribillo con campana de Gauss ~58s) o Spotify opcional, más Jazz suave en menús.",
+      "Sensor acelerómetro «boca abajo» sin spoilers, apuestas grupo a grupo con ficha neón y tutorial automático con voz TTS en español.",
+    ],
+    stack: ["React", "TypeScript", "Capacitor", "Android APK"],
+    repoUrl: "https://github.com/Shiro32-Nexo32/CronoBeat",
+    liveUrl: "https://shiro32-nexo32.github.io/CronoBeat/",
+    download: {
+      label: "Descargar APK (.apk)",
+      url: "https://github.com/Shiro32-Nexo32/CronoBeat/releases/latest/download/CronoBeat.apk",
+      meta: "Android 8+ · Release v1.0.0",
+    },
+    media: {
+      type: "image",
+      src: "assets/projects/cronobeat.jpg",
+      alt: "Captura de CronoBeat mostrando el menú neón musical",
+    },
+  },
+  {
     id: "kirby-island",
     shortName: "Kirby Island",
     version: "v2.0.0",
