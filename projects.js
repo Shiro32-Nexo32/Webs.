@@ -13,6 +13,36 @@ window.SITE_CONFIG = {
 
 window.PROJECTS = [
   {
+    id: "comedor",
+    shortName: "Comedor",
+    version: "v1.0.0",
+    platform: "Android 8+ & Web",
+    category: "Comedor escolar",
+    accent: "#EF8275",
+    accentSoft: "#FFEAE5",
+    tagline: "Recuento mensual de comedor escolar en 1 pantalla, sencillo y 100 % offline.",
+    pitch:
+      "Pensada para monitores de comedor: 3 clases (A, B y C) con 17 líneas numéricas cada una, calendario real de lunes a viernes sin fines de semana, botones discretos de día inicial/final del mes, gestión de festivos y comprobación matemática automática antes de pasarlo a papel.",
+    highlights: [
+      "3 pestañas pastel (A, B y C) con 17 líneas numéricas (1–17) y guardado automático 100 % offline en el teléfono.",
+      "Semanas reales L–V independientes (no acumuladas) con columna TOT semanal, festivos y rango Inicio/Fin por mes.",
+      "Recuento final de mes con comprobación triple (Σ semanas · Σ días · Σ nº 1–17) y resumen listo para copiar.",
+    ],
+    stack: ["Kotlin", "Jetpack Compose", "Material 3", "Android APK"],
+    repoUrl: "https://github.com/Shiro32-Nexo32/Comedor",
+    liveUrl: "https://shiro32-nexo32.github.io/Comedor/",
+    download: {
+      label: "Descargar APK (.apk)",
+      url: "https://github.com/Shiro32-Nexo32/Comedor/releases/latest/download/Comedor.apk",
+      meta: "Android 8+ · Release v1.0.0",
+    },
+    media: {
+      type: "image",
+      src: "assets/projects/comedor.png",
+      alt: "Banner de Comedor mostrando la interfaz pastel en Android",
+    },
+  },
+  {
     id: "cronobeat",
     shortName: "CronoBeat",
     version: "v1.0.1",
