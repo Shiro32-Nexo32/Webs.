@@ -45,7 +45,7 @@ window.PROJECTS = [
   {
     id: "kirby-island",
     shortName: "Kirby Island",
-    version: "v2.0.0",
+    version: "v3.0.0",
     platform: "Windows 10 / 11",
     category: "Escritorio interactivo",
     accent: "#C21867",
@@ -63,8 +63,8 @@ window.PROJECTS = [
     liveUrl: "https://shiro32-nexo32.github.io/Kirbir/",
     download: {
       label: "Descargar instalador (.exe)",
-      url: "https://github.com/Shiro32-Nexo32/Kirbir/releases/download/v2.0.0/Kirby.Island.Setup.2.0.0.exe",
-      meta: "Windows x64 · Release v2.0.0",
+      url: "https://github.com/Shiro32-Nexo32/Kirbir/releases/download/v3.0.0/Kirby.Island.Setup.3.0.0.exe",
+      meta: "Windows x64 · Release v3.0.0",
     },
     media: {
       type: "image",
@@ -75,7 +75,7 @@ window.PROJECTS = [
   {
     id: "smart-drive",
     shortName: "Smart Drive",
-    version: "v0.22.3",
+    version: "v0.22.7",
     platform: "Android 8+",
     category: "Pantalla de coche",
     accent: "#0B6E99",
@@ -94,7 +94,7 @@ window.PROJECTS = [
     download: {
       label: "Descargar APK (.apk)",
       url: "https://github.com/Shiro32-Nexo32/SmartDrive/releases/latest/download/SmartDrive.apk",
-      meta: "Android 8+ · Release v0.22.3",
+      meta: "Android 8+ · Release v0.22.7",
     },
     media: {
       type: "image",
@@ -135,9 +135,9 @@ window.PROJECTS = [
   {
     id: "koi-tracker",
     shortName: "KOI Tracker",
-    version: "Web · Archivo",
+    version: "Web · En vivo",
     platform: "Web / TypeScript",
-    category: "Proyecto web anterior",
+    category: "Estadísticas esports",
     accent: "#5B3FD9",
     accentSoft: "#EFEAFE",
     tagline: "Panel de seguimiento de cuentas SoloQ para Movistar KOI (MKOI).",
@@ -154,7 +154,7 @@ window.PROJECTS = [
     download: {
       label: "Abrir KOI Tracker",
       url: "https://shiro32-nexo32.github.io/KOI/",
-      meta: "Web en vivo · Version de archivo",
+      meta: "Web en vivo · Sincronización OP.GG",
     },
     media: {
       type: "image",
