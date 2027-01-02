@@ -195,18 +195,18 @@ window.PROJECTS = [
   {
     id: "comedor",
     shortName: "Comedor",
-    version: "v1.0.0",
+    version: "v1.1.0",
     platform: "Android 8+ & Web",
     category: "Comedor escolar",
     accent: "#EF8275",
     accentSoft: "#FFEAE5",
     tagline: "Recuento mensual de comedor escolar en 1 pantalla, sencillo y 100 % offline.",
     pitch:
-      "Pensada para monitores de comedor: 3 clases (A, B y C) con 17 líneas numéricas cada una, calendario real de lunes a viernes sin fines de semana, botones discretos de día inicial/final del mes, gestión de festivos y comprobación matemática automática antes de pasarlo a papel.",
+      "Pensada para monitores de comedor: 3 clases (A, B y C) con 17 líneas numéricas cada una, calendario real de lunes a viernes, día inicial/final del mes, bloqueo de días cerrados para evitar clics accidentales, auto-actualización integrada sin perder datos y comprobación automática antes de pasarlo a papel.",
     highlights: [
       "3 pestañas pastel (A, B y C) con 17 líneas numéricas (1–17) y guardado automático 100 % offline en el teléfono.",
-      "Semanas reales L–V independientes (no acumuladas) con columna TOT semanal, festivos y rango Inicio/Fin por mes.",
-      "Recuento final de mes con comprobación triple (Σ semanas · Σ días · Σ nº 1–17) y resumen listo para copiar.",
+      "Cerrar y bloquear días (🔒) para impedir cambios accidentales, más rango Inicio/Fin por mes y gestión de festivos.",
+      "Actualizador integrado vía GitHub Releases sin perder datos y recuento final de mes listo para copiar.",
     ],
     stack: ["Kotlin", "Jetpack Compose", "Material 3", "Android APK"],
     repoUrl: "https://github.com/Shiro32-Nexo32/Comedor",
@@ -214,7 +214,7 @@ window.PROJECTS = [
     download: {
       label: "Descargar APK (.apk)",
       url: "https://github.com/Shiro32-Nexo32/Comedor/releases/latest/download/Comedor.apk",
-      meta: "Android 8+ · Release v1.0.0",
+      meta: "Android 8+ · Release v1.1.0",
     },
     media: {
       type: "image",
